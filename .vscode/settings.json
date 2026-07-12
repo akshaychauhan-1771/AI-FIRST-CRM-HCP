@@ -1,0 +1,9 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/Backend/venv/scripts/python.exe",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/Backend/venv/Lib/site-packages"
+    ],
+    "python.analysis.diagnosticSeverityOverrides": {
+        "reportMissingImports": "none"
+    }
+}
